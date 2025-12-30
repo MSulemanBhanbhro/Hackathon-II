@@ -1,55 +1,40 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Phase-1 Todo – In-Memory Python CLI Application Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-Driven Development (SDD)
+Spec-Driven Development (spec → plan → tasks → implementation). Zero boilerplate thinking (Claude generates code from specs). All features traceable to written specs.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Simplicity First
+Simplicity first, extensibility later. Deterministic behavior (no randomness, no hidden state). Start simple, YAGNI principles. Minimal viable implementation for each feature.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Human-Readable CLI UX
+Human-readable CLI UX. Clean, modular Python code (single responsibility). Console application (no web, no GUI) with intuitive command structure and clear feedback.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### In-Memory Storage Constraint
+In-memory storage only (no database, no files). Python 3.13+ required. No external frameworks (standard library only) to maintain simplicity and determinism.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Quality Standards
+Clean, modular Python code (single responsibility). Predictable CLI commands and outputs. All features traceable to written specs with clear task lifecycle (create → update → complete → delete).
 
-### [PRINCIPLE_6_NAME]
+### Extensibility Ready
+Codebase is spec-compliant and readable. Ready to evolve into Phase-2 (DB / API) without rewrite. Small, testable changes with precise code references.
 
+## Quality Standards
+- All features traceable to written specs
+- Clean, modular Python code (single responsibility)
+- Predictable CLI commands and outputs
+- Clear task lifecycle (create → update → complete → delete)
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Constraints
+- In-memory storage only (no database, no files)
+- Python 3.13+
+- Console application (no web, no GUI)
+- No external frameworks (standard library only)
+- Include uv package manager
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All development must follow the spec-driven approach: spec → plan → tasks → implementation. Code changes require traceability to written specifications. Quality standards must be maintained with clean, modular Python code. The constitution supersedes all other practices and any amendments require documentation and approval.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-30 | **Last Amended**: 2025-12-30
